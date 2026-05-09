@@ -50,7 +50,7 @@ const TRAFFIC_STORY_CARDS = [
   {
     title: 'Signal Bottlenecks',
     subtitle: 'Locate high-volume, low-speed intersections',
-    image: 'https://images.unsplash.com/photo-1461716834815-9a3d6b7f2f12?auto=format&fit=crop&w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=1600&q=80'
   }
 ];
 
@@ -257,7 +257,7 @@ function App() {
 
   useEffect(() => {
     refreshAll();
-    const timer = setInterval(refreshAll, 30000);
+    const timer = setInterval(refreshAll, 10000);
     return () => clearInterval(timer);
   }, []);
 
